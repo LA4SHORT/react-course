@@ -1,0 +1,50 @@
+.todo-item{
+    padding: 16px;
+    border: 1px solid black;
+    margin: 16px;
+}
+
+.popup {
+    border-radius: 4px;
+    background-color: white;
+    padding: 16px;
+    text-align: center;
+    width: 320px;
+    z-index: 10;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+}
+
+.popup__btns {
+    margin-top: 16px;
+}
+
+.popup__btn {
+    padding: 4px 8px;
+    margin: 4px;
+    border: 1px solid #09a9dc;
+    border-radius: 4px;
+    background-color: #09a9dc;
+    color: white;
+    cursor: pointer;
+    width: 64px;
+}
+
+.popup__btn--cancel {
+    background-color: transparent;
+    color: #09a9dc;
+}
+
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.75);
+    z-index: 1;
+}
